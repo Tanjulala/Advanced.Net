@@ -1,0 +1,15 @@
+﻿@model BloodBankMng.EF.Tables.Donor
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<h2>Are you sure to delete?</h2>
+<h4>Name: @Model.FullName</h4>
+
+<form method="post">
+    <input type="hidden" name="DonorId" value="@Model.DonorId"/>
+    <input type="submit" value="Yes" name="decision" class="btn btn-danger"/>
+    <input type="submit" value="No" name="decision" class="btn btn-success" />
+</form>

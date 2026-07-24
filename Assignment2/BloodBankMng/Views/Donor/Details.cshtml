@@ -1,0 +1,17 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model BloodBankMng.EF.Tables.Donor
+@{
+}
+
+<h1>Donor Details</h1>
+<h4>ID: @Model.DonorId</h4>
+<h4>Name: @Model.FullName</h4>
+<h4>Blood Group: @Model.BloodGroup</h4>
+<h4>Contact: @Model.ContactNo</h4>
+<h4>City: @Model.City</h4>
+<h4>Last Donation: @Model.LastDonationDate</h4>
+
+<a href="/Donor/Index">Back</a>
+

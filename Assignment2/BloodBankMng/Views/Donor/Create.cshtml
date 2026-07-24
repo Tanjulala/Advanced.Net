@@ -1,0 +1,48 @@
+﻿@model BloodBankMng.EF.Tables.Donor
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<h2>Add New Donor</h2>
+
+@Html.ValidationSummary()
+
+<form method="post">
+
+    <label></>Full Name:</label>
+    <input type="text" name="FullName" value="@Model.FullName" class="form-control" />  
+    <span class="text-danger"> @Html.ValidationMessage("FullName")</span>
+        <br>
+        <br>
+
+    <label>Blood Group:</label>
+    <input type="text" name="BloodGroup" value="@Model.BloodGroup" class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("BloodGroup")</span>
+    <br>
+    <br>
+
+    <label>Contact No:</label>
+    <input type="text" name="ContactNo" value="@Model.ContactNo" class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("ContactNo")    </span>
+    <br>
+    <br>
+
+    <label>City:</label>
+    <input type="text" name="City" value="@Model.City" class="form-control" />
+    <span class="text-danger"> @Html.ValidationMessage("City")</span>
+    <br>
+    <br>
+
+   <label> Last Donation Date:</label>
+    <input type="date" name="LastDonationDate" value="@Model.LastDonationDate?.ToString("yyyy-MM-dd")"class="form-control" />
+    <span class="text-danger">@Html.ValidationMessage("LastDonationDate")</span>
+    <br>
+    <br>
+
+    <br>
+
+    <input type="submit" value="Save" class="btn btn-primary" />
+
+</form>
